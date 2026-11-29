@@ -1,0 +1,376 @@
+\documentclass[11pt]{article}
+
+% ---------- Packages ----------
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}                        % Palatino font — elegant, widely used in top econ CVs
+\usepackage[top=0.75in, bottom=0.75in, left=0.80in, right=0.80in]{geometry}
+\usepackage{enumitem}
+% Custom descending-numbered publication list (no external package needed)
+\newcounter{pubno}
+\newcommand{\publ}[1]{%
+  \addtocounter{pubno}{-1}%
+  \par\noindent\hangindent=2.4em\hangafter=1%
+  \makebox[1.8em][r]{[\thepubno]}\enspace #1%
+  \vspace{4.5pt}%
+}
+\usepackage{titlesec}
+\usepackage{needspace}
+\usepackage{microtype}                       % Better text justification
+\usepackage{array}
+\usepackage[colorlinks=true, urlcolor=black, hidelinks]{hyperref}
+
+% ---------- Layout ----------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{plain}
+
+% ---------- Section style: small caps + thin rule ----------
+\titleformat{\section}
+  {\normalsize\scshape}
+  {}
+  {0pt}
+  {}
+  [\vspace{1pt}\hrule\vspace{3pt}]
+\titlespacing*{\section}{0pt}{9pt}{3pt}
+
+% ---------- List defaults ----------
+\setlist{noitemsep, topsep=1pt, parsep=0pt, partopsep=0pt}
+\setlist[itemize]{leftmargin=1.5em}
+\setlist[enumerate]{leftmargin=2.5em}
+
+% ---------- Convenience commands ----------
+\newcommand{\gap}{\vspace{3pt}}             % small gap between sub-entries in a section
+
+% ---------- Document ----------
+\begin{document}
+
+%============================================================
+%  HEADER
+%============================================================
+\begin{center}
+  {\LARGE\bfseries Naveen Sunder}\\[5pt]
+  {\small Department of Economics, Bentley University\enspace|\enspace Waltham, MA 02452}\\[3pt]
+  {\small \href{https://www.naveensunder.com}{www.naveensunder.com}%
+    \enspace|\enspace nsunder@bentley.edu}
+\end{center}
+
+\vspace{2pt}
+
+%============================================================
+%  FIELDS OF INTEREST
+%============================================================
+\section*{Fields of Interest}
+
+{\small Health Economics \enspace$\cdot$\enspace
+        Development Economics \enspace$\cdot$\enspace
+        Economics of Education}
+
+%============================================================
+%  ACADEMIC POSITIONS
+%============================================================
+\section*{Academic Positions}
+
+{\small
+\textbf{Associate Professor of Economics}, Bentley University \hfill 2026--Present \\[2pt]
+\textbf{Assistant Professor of Economics}, Bentley University \hfill 2020--2026 \\[4pt]
+\textbf{Associate Member}, REAL Centre, University of Cambridge (UK) \hfill 2020--Present \\[4pt]
+\textbf{Postdoctoral Research Fellow}, Harvard T.H. Chan School of Public Health \hfill 2019--2020
+}
+
+%============================================================
+%  EDUCATION
+%============================================================
+\section*{Education}
+
+{\small
+\textbf{Ph.D.\ in Economics}, Cornell University \hfill 2019 \\[2pt]
+\textbf{M.A.\ in Economics}, Delhi School of Economics \hfill 2010 \\[2pt]
+\textbf{B.A.\ (Hons.)\ in Economics}, University of Delhi \hfill 2008
+}
+
+%============================================================
+%  PEER-REVIEWED PUBLICATIONS
+%============================================================
+\section*{Peer-Reviewed Publications}
+
+{\small\setcounter{pubno}{23}%   % counter starts at N+1=23; each \publ decrements before printing
+\publ{Does Greater Flexibility of Online Labor Markets Encourage Female Labor Force
+  Participation? (with Rakesh Banerjee, Tushar Bharati, Adnan Fakir, and Yiwei Qian).
+  \textit{Labor Economics} (2025).}
+\publ{Mind the Knowledge Gap: Exploring Geographic Patterns in Economics of Education
+  Publications (with Savannah Adkins).
+  \textit{Southern Economic Journal} (2025).}
+\publ{Obesity--Education Gradient among Women: Evidence from Two African Countries
+  (with Averi Chakrabarti).
+  \textit{Journal of Development Effectiveness} (2025).}
+\publ{Crime and Human Capital in India (with Smriti Sharma).
+  \textit{World Development} (2025).}
+\publ{Parents' Access to Schools and Intergenerational Human Capital: Evidence from India.
+  \textit{Journal of Human Resources} (conditionally accepted, 2025).}
+\publ{Improving Child Learning through Community--School Partnerships
+  (with Ricardo Sabates, Deepak Kumar, Suman Bhattacharjea, and Wilima Wadhwa).
+  \textit{Labor Economics} (2024).}
+\publ{Education and Mental Health: Average and Distributional Effects in the Long Run
+  (with Yanan Li).
+  \textit{Labor Economics} (2024).}
+\publ{Health Insurance and Infant Mortality: Evidence from India (with Anaka Aiyar).
+  \textit{Health Economics} (2024).}
+\publ{Impact of Reactive Community-Based Malaria Testing and Response on Malaria
+  Prevalence in Tanzania (with Wei Chang, Jessica Cohen, and others).
+  \textit{Infectious Diseases of Poverty} (2023).}
+\publ{What You Learnt in the Second Grade Matters: A Comparative Study on Cognitive
+  Skill Formation in Madagascar and Senegal (with Heidi Kaila and David Sahn).
+  \textit{Journal of African Economies} (2023).}
+\publ{Women's Education and Diet Diversity (with Soumya Gupta and Prabhu Pingali).
+  \textit{PLOS One} (2023).}
+\publ{Education and Mental Health in Africa: Evidence from Zimbabwe
+  (with Fjolla Kondirolli).
+  \textit{Health Economics} (2022).}
+\publ{Understanding the Accuracy of Teachers' Perceptions of Low-Achieving Learners
+  in India (with Pratik Wadmare, Mansi Nanda, Ricardo Sabates, and Wilima Wadhwa).
+  \textit{International Journal of Educational Research} (2022).}
+\publ{COVID-19 Vaccine Preferences in India
+  (with Prateek Bansal, Alok Raj, and Dhirendra Shukla).
+  \textit{Vaccine} (2022).}
+\publ{Here Comes the Rain Again: Productivity Shocks, Educational Investments, and
+  Child Work (with Christophe Nordman and Smriti Sharma).
+  \textit{Economic Development and Cultural Change} (2022).}
+\publ{Land Inequality and the Provision of Public Works (with Yanan Li).
+  \textit{Journal of Development Studies} (2022).}
+\publ{What Doesn't Kill Her Will Make Her Depressed (with Yanan Li).
+  \textit{Economics and Human Biology} (2021).}
+\publ{Gender Imbalances in Indian Diets (with Soumya Gupta and Prabhu Pingali).
+  \textit{Food and Nutrition Bulletin} (2020).}
+\publ{Market Access, Production Diversity, and Diet Diversity: Evidence from India
+  (with Soumya Gupta and Prabhu Pingali).
+  \textit{Food and Nutrition Bulletin} (2020).}
+\publ{Marriage Age, Social Status, and Intergenerational Effects in Uganda.
+  \textit{Demography} (2019).}
+\publ{Arriving at a Decision: A Semi-Parametric Approach to Institutional Birth
+  Choice in India (with Prateek Bansal and Ricardo Daziano).
+  \textit{Journal of Choice Modelling} (2019).}
+\publ{Transitioning toward Nutrition-Sensitive Food Systems in Developing Countries
+  (with Prabhu Pingali).
+  \textit{Annual Review of Resource Economics} (2017).}
+\vspace{-1pt}
+}
+
+%============================================================
+%  WORKING PAPERS
+%============================================================
+\section*{Working Papers}
+
+% One list: R&R papers first, then papers with drafts, then the others.
+{\small\setcounter{pubno}{14}%   % counter starts at N+1=14; each \publ decrements before printing
+\publ{Foreign Aid and Child Health in Sub-Saharan Africa (with Akshay Ramana).
+  \textit{Revise and Resubmit, Nature Communications.}}
+\publ{COVID-19 and Online Labour Markets: Is the Gig Economy a Magic Bullet?
+  (with Rakesh Banerjee, Tushar Bharati, Adnan Fakir, and Yiwei Qian).
+  \textit{Revise and Resubmit, Review of Development Economics.}}
+\publ{Machine, Human, or Both?}
+\publ{Testing Judge Leniency Designs When the Truth Is Known: A Replication and
+  Extension of Sigstad (2026).}
+\publ{The Company You Keep: Peer Effects of Early Childhood Education on Learning and
+  Mental Health in Early Adolescence (with Yanan Li and Nidhiya Menon).}
+\publ{Gendered Language and Women's Agency (with Raine Spearman).}
+\publ{Low Cost, High Reach: Mobile Interventions for Foundational Learning during
+  School Closures (with Deepak Kumar, Ruchi Chaudhary, Siddhesh Mhatre,
+  Rukmini Banerji, and Wilima Wadhwa).}
+\publ{Medical Advancements and Later Life Mortality: Evidence from Sulfa Drugs
+  (with Jason Fletcher and Hamid Noghanibehambari).}
+\publ{Toxic Tradeoffs: Ambient Air Quality and Mental Health in Africa
+  (with Chon-Kit Ao).}
+\publ{Negative Spillovers of Health Nudges
+  (with Chon-Kit Ao, Somdeep Chatterjee, and Chien-Yu Lai).}
+\publ{Education and Trust in Medicine: Evidence from Five Natural Experiments in Africa
+  (with Akshay Ramana and Lakshana Rachman).}
+\publ{Temperature and Productivity (with Krishna Meegada).}
+\publ{Impact of Affirmative Action Policies on Education in India.}
+\vspace{-1pt}
+}
+
+%============================================================
+%  CONFERENCES AND INVITED PRESENTATIONS
+%============================================================
+\needspace{6\baselineskip}
+\section*{Conferences and Invited Presentations}
+
+\noindent{\small%
+\begin{tabular}[t]{@{}p{0.58cm}p{14.0cm}@{}}
+\textbf{2025} & Southern Economic Association; Indian Institute of Management, Kolkata;
+               Interdisciplinary Research Ethics and Norms Conference, Baylor University \\[3pt]
+\textbf{2024} & American Economic Association Annual Meeting (organized session);
+               Department Seminar, Indian Institute of Management, Kolkata \\[3pt]
+\textbf{2023} & APPAM Conference, Washington DC (organized session);
+               IAAE Conference, Oslo; Association for Education Finance and Policy, Washington DC;
+               Professional Development Lecture Series, University of Delhi;
+               International Workshop of Applied Economics of Education, Catanzaro, Italy \\[3pt]
+\textbf{2022} & Workshop on Public Policies: Education and Health, Barcelona;
+               Eastern Economic Association \\[3pt]
+\textbf{2021} & Essen Economics of Mental Health Conference; American Society of Health Economics;
+               Essen Health Conference; Population Association of America;
+               Society of Operations Management \\[3pt]
+\textbf{2020} & Harvard T.H. Chan School of Public Health (seminar);
+               Essen Economics of Mental Health Workshop;
+               Tufts Food and Nutrition Symposium;
+               Eastern Economic Association, Boston;
+               Central Square Foundation, Delhi;
+               Madras School of Economics \\[3pt]
+\textbf{2019} & American Economic Association Annual Meeting;
+               APPAM Conference, Washington DC;
+               PAL Network Conference, Kathmandu;
+               Asian Workshop on Econometrics and Health Economics, Hokkaido \\[3pt]
+\textbf{2018} & CSAE Conference, Oxford; IZA World Labor Conference;
+               APPAM Conference; Southern Economic Association \\
+\end{tabular}
+}
+
+%============================================================
+%  TEACHING
+%============================================================
+\section*{Teaching}
+
+{\small
+\textbf{Bentley University} \hfill 2020--Present \\
+Intermediate Microeconomics (standard, honors, and asynchronous);
+Development Economics (standard and honors);
+Research in Development Economics (honors; co-developed)
+
+\gap
+\textbf{Cornell University} \hfill 2014--2019 \\
+Introductory Microeconomics; Introductory Macroeconomics; Intermediate Microeconomics
+
+\gap
+\textit{Online Teaching Certifications}: Fundamentals of Online Teaching (Online Learning
+Consortium); Designing Your Own Online Course (Quality Matters)
+}
+
+%============================================================
+%  GRANTS, AWARDS, AND FELLOWSHIPS
+%============================================================
+\section*{Grants, Awards, and Fellowships}
+
+{\small
+\begin{itemize}[itemsep=2pt]
+  \item Business Dean Faculty Excellence Award, Bentley University (2026)
+  \item Center for Health and Business (CHB) Seed Grant (2025)
+  \item Bentley Health Thought Leadership Network Seed Grant (2024)
+  \item Bentley Faculty Development (FAC) Grant (2021, 2024, 2025)
+  \item Asian Development Bank Institute (ADBI) Project Funding;
+        ASHEcon Diversity Scholarship (2021)
+  \item Einaudi Center International Research Travel Grant (2018)
+  \item International Association of Applied Econometrics Travel Grant (2016, 2018)
+  \item Cornell Population Center Conference and Travel Grants (2015--2016)
+  \item Cornell Graduate School Research Travel Grant (2016)
+  \item Cornell Labor Economics Small Grant (2013)
+  \item Ernst Liu Family Outstanding Teaching Award, Cornell University (2015)
+  \item Sage Fellowship, Cornell University (2013--2018)
+\end{itemize}
+}
+
+%============================================================
+%  SERVICE
+%============================================================
+\section*{Service}
+
+\textbf{Departmental Service} \hfill Bentley University
+{\small
+\begin{itemize}[itemsep=2pt]
+  \item Chair, Scholarly Activity Committee (3 years); Member (2020--Present)
+  \item Member, Tenure-Track Faculty Search Committees (3 searches; 2020--2025)
+  \item Co-organized Economics Department Research Seminar Series (2026)
+  \item Drafted Department Research and Impact Statement for accreditation and merit review
+  \item Faculty Advisor, Omicron Delta Epsilon Economics Honors Society (2023--2025)
+  \item Library Liaison, Department of Economics (2020--Present)
+\end{itemize}
+}
+
+\gap
+\textbf{University Service} \hfill Bentley University
+{\small
+\begin{itemize}[itemsep=2pt]
+  \item Member, Board of Trustees Academic Affairs Committee (2023--Present)
+  \item Member, Salary and Benefits Committee (2025--Present)
+  \item Member, Bentley Learning and Teaching Council;
+        co-organized session, BLTC Annual Learning and Teaching Colloquium (2025)
+  \item Faculty Advisor, South Asian Students Association (2025--Present)
+  \item Faculty Mentor, Falcon's Nest Pitch Competition (2023--2025)
+  \item Faculty Marshal, Commencement Ceremony (2022, 2023, 2025)
+\end{itemize}
+}
+
+\gap
+\textbf{Professional Service}
+{\small
+\begin{itemize}[itemsep=2pt]
+  \item Chair/Organizer, Conference Sessions: American Economic Association (2024);
+        APPAM (2023); IAAE (2023); Population Association of America (2022);
+        Association for Education Finance and Policy (2021)
+  \item Abstract Reviewer, Association for Education Finance and Policy (2025)
+  \item Referee, CARTA Grant Proposal (Consortium for Advanced Research Training in Africa) (2023)
+\end{itemize}
+}
+
+%============================================================
+%  REFEREEING
+%============================================================
+\section*{Refereeing}
+
+{\small
+American Journal of Health Economics; Applied Economics; Applied Economics Letters;
+BMJ Open; Bulletin of Economic Research; Economic Modelling; Economics Bulletin;
+Economics and Human Biology; Economics Letters; Economics of Education Review;
+Education Economics; Global Food Security; Health Economics;
+International Journal of Educational Research; Journal of Policy Analysis and Management;
+Journal of Public Economics; \textit{Lancet} (South-East Asia); PLOS One;
+Proceedings of the National Academy of Sciences; Review of Economics of the Household;
+Scientific Reports; Social Science \& Medicine; SSM--Population Health; World Development
+}
+
+%============================================================
+%  MENTORING
+%============================================================
+\section*{Mentoring}
+
+\textbf{Undergraduate Research Mentoring} \hfill Bentley University, 2020--Present
+{\small
+\begin{itemize}[itemsep=2pt]
+  \item Mentored eleven undergraduate research assistants through the Valente Center RA Program
+        on projects in health, development, and education economics; former mentees have enrolled
+        in graduate programs at Northwestern, NYU, Johns Hopkins, Georgetown,
+        and the University of Chicago.
+  \item Supervised three Honors capstone students; one capstone evolved into a co-authored paper
+        currently at \textit{Revise and Resubmit} at \textit{Nature Communications}.
+\end{itemize}
+}
+
+\gap
+\textbf{Graduate and Post-Doctoral Mentoring}
+{\small
+\begin{itemize}[itemsep=2pt]
+  \item Co-authored with and mentored junior researchers at the University of Sussex and
+        University of Cambridge (UK); collaborations produced multiple publications in
+        \textit{Health Economics} and \textit{Labor Economics}.
+  \item Providing feedback on research design and grant proposals for African PhD students
+        through the Partnership for Economic Policy (PEP) Network (2026);
+        mentored participants in a CARTA Graduate Grant Writing Workshop (2023).
+\end{itemize}
+}
+
+%============================================================
+%  OTHER EMPLOYMENT
+%============================================================
+\section*{Other Employment}
+
+{\small
+\textbf{Graduate Research Assistant}, Tata-Cornell Institute, Cornell University
+  \hfill 2016--2019 \\[2pt]
+\textbf{Research Associate}, Jameel Poverty Action Lab (J-PAL)
+  \hfill 2011--2013 \\[2pt]
+\textbf{Research Associate}, Indian School of Business, Hyderabad
+  \hfill 2010--2011 \\[2pt]
+\textbf{Research Intern}, with Prof.\ Jean Dr\`{e}ze (Allahabad University)
+  \hfill 2008
+}
+
+\end{document}

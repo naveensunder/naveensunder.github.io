@@ -5,31 +5,36 @@ description: "Working papers and work in progress by Naveen Sunder."
 permalink: /working-papers/
 has_pubs: true
 ---
-<section class="page-content">
+<section class="page-content pubs-page">
   <h1 class="page-title">Working Papers</h1>
-  <div class="research-list">
-
-    <section class="pub-section">
-      <div class="pub-section-head"><h2 class="pub-group">Working Papers</h2></div>
-      <div class="pub-section-body">
-        {%- for p in site.data.working_papers.papers %}
-        {%- assign pub = p %}
-        {%- assign pubid = "wp-" | append: forloop.index %}
-        {% include pub.html %}
-        {%- endfor %}
-      </div>
-    </section>
-
-    <section class="pub-section">
-      <div class="pub-section-head"><h2 class="pub-group">Work in Progress</h2></div>
-      <div class="pub-section-body">
-        {%- for p in site.data.working_papers.progress %}
-        {%- assign pub = p %}
-        {%- assign pubid = "wip-" | append: forloop.index %}
-        {% include pub.html %}
-        {%- endfor %}
-      </div>
-    </section>
-
+  {%- comment -%}
+  One numbered list, like the Publications page. Papers whose status says
+  "Revise and resubmit" come first, then the drafts under "papers", then the
+  rest of "progress", each in the order of _data/working_papers.yml.
+  Numbers count down, so the first paper has the highest number.
+  {%- endcomment -%}
+  {%- assign wp = site.data.working_papers %}
+  {%- assign all = wp.papers | concat: wp.progress %}
+  {%- assign total = all | size %}
+  {%- assign wp_count = 0 %}
+  <div class="pub-list">
+    {%- for p in all %}
+    {%- if p.status contains "Revise" %}
+    {%- assign pub = p %}
+    {%- assign pubid = "wp-" | append: wp_count %}
+    {%- assign pubnum = total | minus: wp_count %}
+    {%- assign wp_count = wp_count | plus: 1 %}
+    {% include pub.html %}
+    {%- endif %}
+    {%- endfor %}
+    {%- for p in all %}
+    {%- unless p.status contains "Revise" %}
+    {%- assign pub = p %}
+    {%- assign pubid = "wp-" | append: wp_count %}
+    {%- assign pubnum = total | minus: wp_count %}
+    {%- assign wp_count = wp_count | plus: 1 %}
+    {% include pub.html %}
+    {%- endunless %}
+    {%- endfor %}
   </div>
 </section>
