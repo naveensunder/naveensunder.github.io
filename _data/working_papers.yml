@@ -1,48 +1,15 @@
-# Working papers: every paper with a draft file in the "Working Papers" folder, newest first.
+# Working papers: every paper with a draft file in the "Working Papers" folder, in display order
+# (sports papers last).
 # Fields: title, authors (full order from the title page), version (date on the draft), year,
-# pdf (path in this repo) and/or ssrn (link), abstract. Papers without a draft go under "progress" below.
+# pdf (path in this repo) and/or ssrn (link), abstract, optional status (e.g. Submitted). Papers without a draft go under "progress" below.
 
 papers:
-  - title: "Machine, Human, or Both?"
-    authors: [Naveen Sunder]
-    version: September 2026
-    year: 2026
-    ssrn: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7636418
-    abstract: >
-      I evaluate different ways of making an objective decision with a clear decision rule:
-      machine-only, human-only, and a hybrid system. I document four stylized facts. First, replacing
-      the human-only system with automated decisions cuts errors from 8.3 percent to 0.3 percent,
-      while the hybrid regime cuts errors only to between 5.1 and 5.5 percent. Fifth, I show that the
-      actions being evaluated do not change in response to the evaluation technology, and hence do
-      not drive these results. Second, in the hybrid regime the evaluator makes better decisions even
-      in cases where the decisions are not (or cannot be) appealed. Third, appeals are limited by what
-      appellants can observe, not by the number of allowed appeals: I show that they observe errors
-      with noise, and that they appeal only large enough errors. Fourth, the errors that remain in the
-      hybrid regime lead to a residual rent that accrues to some workers, while under automation there
-      is no such rent.
-
-  - title: "Testing Judge Leniency Designs When the Truth Is Known: A Replication and Extension of Sigstad (2026)"
-    authors: [Naveen Sunder]
-    version: September 2026
-    year: 2026
-    ssrn: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7636358
-    abstract: >
-      I conduct a thorough replication of Sigstad (2026), and then extend the analysis on judge
-      leniency designs using several datasets. Using baseball umpires' calls I show that (i)
-      monotonicity fails more often among umpires than among judges; (ii) despite this, the 2SLS
-      estimate is within 1.5 percent of the true estimate; (iii) this is because the cases violating
-      monotonicity have nearly the same effect as others, different from Sigstad (2026)'s findings;
-      and (iv) in this setting, I show that standard tests of leniency designs often reject designs
-      that give unbiased estimates and do not reject others that give biased estimates, suggesting
-      caution in the use of such tests. Additionally, I show that the findings hold in (i) another US
-      baseball league, (ii) a Korean baseball league, and (iii) in six other sports that have
-      judges/umpires adjudicating on player performance, akin to a typical judge leniency design.
-
   - title: "The Company You Keep: Peer Effects of Early Childhood Education on Learning and Mental Health in Early Adolescence"
     authors: [Yanan Li, Nidhiya Menon, Naveen Sunder]
     version: September 2026
     year: 2026
     pdf: /Working Papers/Peer_Effects_KG_Sept2026.pdf
+    status: Submitted
     abstract: >
       Standard evaluations of early childhood education measure returns to the individual attendee,
       ignoring the possibility that skills acquired in early childhood propagate to peers through
@@ -59,11 +26,13 @@ papers:
       disadvantaged students, suggesting that deliberate classroom integration represents a low-cost
       lever for reducing socioeconomic disparities, especially in non-cognitive skill formation.
 
+
   - title: "Gendered Language and Women's Agency"
     authors: [Raine Spearman, Naveen Sunder]
     version: September 2026
     year: 2026
     pdf: /Working Papers/Gendered Language & IPV v2.pdf
+    status: Submitted
     abstract: >
       Many languages have sex-based or gendered grammar, that is, they require speakers to mark
       male/female distinctions as part of regular everyday conversations. For example, in Spanish
@@ -80,11 +49,13 @@ papers:
       cultural-transmission channel. We also show that the pattern remains after controlling for
       different cultural and institutional factors.
 
+
   - title: "Low Cost, High Reach: Mobile Interventions for Foundational Learning during School Closures"
     authors: [Deepak Kumar, Naveen Sunder, Ruchi Chaudhary, Siddhesh Mhatre, Rukmini Banerji, Wilima Wadhwa]
     version: August 2026
     year: 2026
     pdf: /Working Papers/sms_paper_v3.pdf
+    status: Submitted
     abstract: >
       India's schools were closed for 82 weeks during COVID-19; when they reopened in early 2022,
       children returned far behind on foundational skills. We ask whether the cheapest channel
@@ -103,11 +74,13 @@ papers:
       instruction adds a further 0.10 standard deviations. The messages were virtually free to send,
       and the calls cost well under a dollar per child.
 
+
   - title: "Medical Advancements and Later Life Mortality: Evidence from Sulfa Drugs"
     authors: [Jason Fletcher, Hamid Noghanibehambari, Naveen Sunder]
     version: June 2026
     year: 2026
     pdf: /Working Papers/Sulfa_Drug_Mortality_2026_06_25.pdf
+    status: Submitted
     abstract: >
       We study the long-run consequences of a major early-life exposure to a medical innovation: the
       rapid diffusion of sulfonamide antibiotics in the late 1930s. We leverage large cross-state
@@ -124,14 +97,54 @@ papers:
       innovations can generate both immediate mortality gains and persistent improvements in
       longevity over the life course.
 
+  - title: "Machine, Human, or Both?"
+    authors: [Naveen Sunder]
+    version: September 2026
+    year: 2026
+    ssrn: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7636418
+    abstract: >
+      I evaluate different ways of making an objective decision with a clear decision rule:
+      machine-only, human-only, and a hybrid system. I document four stylized facts. First, replacing
+      the human-only system with automated decisions cuts errors from 8.3 percent to 0.3 percent,
+      while the hybrid regime cuts errors only to between 5.1 and 5.5 percent. Fifth, I show that the
+      actions being evaluated do not change in response to the evaluation technology, and hence do
+      not drive these results. Second, in the hybrid regime the evaluator makes better decisions even
+      in cases where the decisions are not (or cannot be) appealed. Third, appeals are limited by what
+      appellants can observe, not by the number of allowed appeals: I show that they observe errors
+      with noise, and that they appeal only large enough errors. Fourth, the errors that remain in the
+      hybrid regime lead to a residual rent that accrues to some workers, while under automation there
+      is no such rent.
+
+
+  - title: "Testing Judge Leniency Designs When the Truth Is Known: A Replication and Extension of Sigstad (2026)"
+    authors: [Naveen Sunder]
+    version: September 2026
+    year: 2026
+    ssrn: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7636358
+    abstract: >
+      I conduct a thorough replication of Sigstad (2026), and then extend the analysis on judge
+      leniency designs using several datasets. Using baseball umpires' calls I show that (i)
+      monotonicity fails more often among umpires than among judges; (ii) despite this, the 2SLS
+      estimate is within 1.5 percent of the true estimate; (iii) this is because the cases violating
+      monotonicity have nearly the same effect as others, different from Sigstad (2026)'s findings;
+      and (iv) in this setting, I show that standard tests of leniency designs often reject designs
+      that give unbiased estimates and do not reject others that give biased estimates, suggesting
+      caution in the use of such tests. Additionally, I show that the findings hold in (i) another US
+      baseball league, (ii) a Korean baseball league, and (iii) in six other sports that have
+      judges/umpires adjudicating on player performance, akin to a typical judge leniency design.
+
+
 # Work in progress: no draft yet. Fields: title, authors, optional status.
+# For an R&R use status: Revise and resubmit, plus status_journal (shown in italics). R&R papers are listed first.
 progress:
   - title: "Foreign Aid and Child Health in Sub-Saharan Africa"
     authors: [Akshay Ramana, Naveen Sunder]
-    status: "Revise and resubmit, Nature Communications"
+    status: Revise and resubmit
+    status_journal: Nature Communications
   - title: "COVID-19 and Online Labour Markets: Is the Gig Economy a Magic Bullet?"
     authors: [Rakesh Banerjee, Tushar Bharati, Adnan Fakir, Yiwei Qian, Naveen Sunder]
-    status: "Revise and resubmit, Review of Development Economics"
+    status: Revise and resubmit
+    status_journal: Review of Development Economics
   - title: "Toxic Tradeoffs: Ambient Air Quality and Mental Health in Africa"
     authors: [Chon-Kit Ao, Naveen Sunder]
   - title: "Negative Spillovers of Health Nudges"

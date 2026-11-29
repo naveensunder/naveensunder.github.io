@@ -3,7 +3,7 @@ One entry in a publication list. Set these before including:
   pub   : a record from _data/publications.yml or _data/working_papers.yml
   pubid : a unique id string for this entry (used by the abstract / cite panels)
   pubnum: optional number shown to the left of the entry (Publications page)
-Fields used: title, authors, journal, year, volume, pages, doi, url, pdf, ssrn, version, status, abstract.
+Fields used: title, authors, journal, year, volume, pages, doi, url, pdf, ssrn, version, status, status_journal, abstract.
 {%- endcomment -%}
 {%- assign na = pub.authors | size -%}
 {%- capture apa_authors -%}
@@ -76,8 +76,10 @@ Fields used: title, authors, journal, year, volume, pages, doi, url, pdf, ssrn, 
   <h3 class="pub-title">{{ pub.title }}</h3>
   <p class="pub-cite">{{ apa_authors }}
     {%- if pub.journal %}<br><em>{{ pub.journal }}</em>, {{ pub.year }}
-    {%- elsif pub.version %}<br>Draft, {{ pub.version }}
-    {%- elsif pub.status %}<br><span class="pub-status">{{ pub.status }}</span>{% endif %}</p>
+    {%- else %}
+    {%- if pub.status %}<br><span class="pub-status">{{ pub.status }}{% if pub.status_journal %}, <em>{{ pub.status_journal }}</em>{% endif %}</span>{% endif %}
+    {%- if pub.version %}<br>Draft, {{ pub.version }}{% endif %}
+    {%- endif %}</p>
   {%- if pub.abstract or pub.url or pub.doi or pub.pdf or pub.ssrn or pub.year %}
   <div class="pub-links">
     {%- if pub.abstract %}

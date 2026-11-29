@@ -32,7 +32,7 @@ Everything in the folder is published, including the PDFs in `Published Papers/`
       Text of the abstract.
   ```
 
-- **Working papers and work in progress:** `_data/working_papers.yml`. A paper with a draft PDF goes under `papers:` (fields `title`, `authors`, `version`, `year`, `pdf` and/or `ssrn` link, `abstract`). A paper without a draft goes under `progress:` (fields `title`, `authors`, optional `status`). Put the draft PDF in `Working Papers/`. The page shows one numbered list: papers whose `status` contains "Revise" (R&R) come first, then `papers:`, then the rest of `progress:`.
+- **Working papers and work in progress:** `_data/working_papers.yml`. A paper with a draft PDF goes under `papers:` (fields `title`, `authors`, `version`, `year`, `pdf` and/or `ssrn` link, `abstract`). A paper without a draft goes under `progress:` (fields `title`, `authors`, optional `status`). Either kind can have `status` (e.g. `Submitted`); for an R&R use `status: Revise and resubmit` plus `status_journal` (shown in italics). Put the draft PDF in `Working Papers/`. The page shows one numbered list: papers whose `status` contains "Revise" (R&R) come first, then `papers:`, then the rest of `progress:`.
 - **Courses:** `teaching.html`.
 - **Contact and CV pages:** `contact.html`, `cv.html`.
 - **Navigation, name, email, profile links (Google Scholar, faculty page):** `_config.yml`.
