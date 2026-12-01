@@ -7,7 +7,7 @@
     - Naveen Sunder
   journal: Journal of Human Resources
   year: 2026
-  url: https://jhr.uwpress.org/content/early/2026/06/01/jhr.0520-10939R3
+  doi: 10.3368/jhr.0520-10939R3
   section: economics
   abstract: >-
     This paper estimates the direct and intergenerational effects of one of the world's largest school
@@ -29,6 +29,7 @@
     - Naveen Sunder
   journal: Labour Economics
   year: 2025
+  doi: 10.1016/j.labeco.2025.102813
   pdf: /Published Papers/2025, Banerjee et al (Labor Economics) Published Version.pdf
   section: economics
   abstract: >-
@@ -48,6 +49,7 @@
     - Naveen Sunder
   journal: Southern Economic Journal
   year: 2025
+  doi: 10.1002/soej.70006
   pdf: /Published Papers/Geography of Edu Pubs - Paper.pdf
   section: economics
   abstract: >-
@@ -92,6 +94,7 @@
     - Naveen Sunder
   journal: World Development
   year: 2025
+  doi: 10.1016/j.worlddev.2025.107161
   pdf: /Published Papers/2025, Sharma & Sunder - Crime and Human Capital In India (World Dev).pdf
   section: economics
   abstract: >-
@@ -114,6 +117,7 @@
     - Naveen Sunder
   journal: Labour Economics
   year: 2024
+  doi: 10.1016/j.labeco.2024.102615
   pdf: /Published Papers/2024, Improving children's foundational learning (Labour Economics).pdf
   section: economics
   abstract: >-
@@ -136,6 +140,7 @@
     - Naveen Sunder
   journal: Labour Economics
   year: 2024
+  doi: 10.1016/j.labeco.2024.102528
   pdf: /Published Papers/2024, Distributional Effects of Education on Mental Health (Labour Economics).pdf
   section: economics
   abstract: >-
@@ -155,6 +160,7 @@
     - Naveen Sunder
   journal: Health Economics
   year: 2024
+  doi: 10.1002/hec.4798
   pdf: /Published Papers/2024, Health insurance and child mortality (Health Economics).pdf
   section: economics
   abstract: >-
@@ -178,6 +184,7 @@
     - et al.
   journal: Infectious Diseases of Poverty
   year: 2023
+  doi: 10.1186/s40249-023-01166-0
   pdf: >-
     /Published Papers/Non-Econ Publications/2024, Impact of community based testing on Malaria Prevalence
     (Infectious Diseases of Poverty).pdf
@@ -214,6 +221,7 @@
     - Naveen Sunder
   journal: Journal of African Economies
   year: 2023
+  doi: 10.1093/jae/ejad018
   pdf: >-
     /Published Papers/2024, Effects of Early Academic Performance on Adult Human Capital (J African Econ)
     .pdf
@@ -236,6 +244,7 @@
     - Naveen Sunder
   journal: PLOS One
   year: 2023
+  doi: 10.1371/journal.pone.0283935
   pdf: /Published Papers/Non-Econ Publications/2023, Men's Education & Diet Diversity (PLOS One).pdf
   section: health-policy
   abstract: >-
@@ -259,6 +268,7 @@
     - Naveen Sunder
   journal: Health Economics
   year: 2022
+  doi: 10.1002/hec.4565
   pdf: /Published Papers/2022, Mental health effects of education (Health Economics).pdf
   section: economics
   abstract: >-
@@ -280,6 +290,7 @@
     - Naveen Sunder
   journal: International Journal of Educational Research
   year: 2022
+  doi: 10.1016/j.ijedro.2022.100198
   pdf: >-
     /Published Papers/Non-Econ Publications/2022, Understanding Accuracy of Teachers Perceptions (IJERO).pdf
   section: health-policy
@@ -301,6 +312,7 @@
     - Naveen Sunder
   journal: Vaccine
   year: 2022
+  doi: 10.1016/j.vaccine.2022.02.077
   pdf: /Published Papers/Non-Econ Publications/2022, Covid-19 Vaccine Preferences in India (Vaccine).pdf
   section: health-policy
   abstract: >-
@@ -321,6 +333,7 @@
     - Naveen Sunder
   journal: Economic Development and Cultural Change
   year: 2022
+  doi: 10.1086/713937
   pdf: /Published Papers/2022, Productivity Shocks, Educational Inv & Child Work (EDCC).pdf
   section: economics
   abstract: >-
@@ -338,6 +351,7 @@
     - Naveen Sunder
   journal: Journal of Development Studies
   year: 2022
+  doi: 10.1080/00220388.2021.2008362
   pdf: /Published Papers/2022, Land Inequality & Workfare Policies (JDS).pdf
   section: economics
   abstract: >-
@@ -359,6 +373,7 @@
     - Naveen Sunder
   journal: Economics and Human Biology
   year: 2021
+  doi: 10.1016/j.ehb.2021.101064
   pdf: /Published Papers/2021, What doesnt kill her will make her depressed (Econ Hum Bio).pdf
   section: economics
   abstract: >-
@@ -377,6 +392,7 @@
     - Naveen Sunder
   journal: Food and Nutrition Bulletin
   year: 2020
+  doi: 10.1177/0379572120943780
   pdf: >-
     /Published Papers/Non-Econ Publications/2020, Gender Imbalances in Diets in India (Food & Nutrition
     Bulletin).pdf
@@ -404,6 +420,7 @@
     - Naveen Sunder
   journal: Food and Nutrition Bulletin
   year: 2020
+  doi: 10.1177/0379572120920061
   pdf: >-
     /Published Papers/Non-Econ Publications/2020, Market Access, Production Diversity and Diet Diversity
     (Food & Nutrition Bulletin).pdf
@@ -440,6 +457,7 @@
     - Naveen Sunder
   journal: Demography
   year: 2019
+  doi: 10.1007/s13524-019-00829-8
   pdf: /Published Papers/2019, Intergenerational Effects of Marriage Age (Demography).pdf
   section: economics
   abstract: >-
@@ -462,6 +480,7 @@
     - Naveen Sunder
   journal: Journal of Choice Modelling
   year: 2019
+  doi: 10.1016/j.jocm.2019.04.001
   pdf: >-
     /Published Papers/Non-Econ Publications/2019, A semi-parametric approach to Inst. Birth Choice (J
     Choice Modelling).pdf
@@ -490,6 +509,7 @@
     - Naveen Sunder
   journal: Annual Review of Resource Economics
   year: 2017
+  doi: 10.1146/annurev-resource-100516-053552
   pdf: /Published Papers/2017, Transition towards Nutrition Sensitive Food Systems (ARRE).pdf
   section: economics
   abstract: >-
